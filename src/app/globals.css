@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #F8F7F3;
+  --surface: #EFECE4;
+  --forest: #1B3B2B;
+  --brand: #3B7D4E;
+  --text: #1A1E1B;
+  --muted: #5B625D;
+  --border: #DCDDD5;
+  --white: #FFFFFF;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif), Georgia, serif;
+  color: var(--forest);
+}
+
+html { scroll-behavior: smooth; }
